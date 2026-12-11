@@ -1,0 +1,20 @@
+{
+  "name": "codex-subagent",
+  "version": "1.18.1",
+  "private": true,
+  "license": "MIT",
+  "description": "Drive native Codex Desktop sessions as reusable subagent workers from Antigravity — with full desktop visibility, live monitoring, and human-in-the-loop takeover.",
+  "type": "module",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "test": "node --test scripts/*.test.mjs",
+    "start": "node scripts/subagent-mcp.mjs",
+    "install:plugin": "pwsh.exe -NoProfile -File scripts/install-subagent-plugin.ps1",
+    "hooks": "node scripts/install-codex-hooks.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.1",
+    "better-sqlite3": "13.0.3",
+    "zod": "4.6.7"
+  }
+}

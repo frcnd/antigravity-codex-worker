@@ -1,0 +1,11 @@
+{
+  "name": "codex-subagent",
+  "displayName": "Antigravity Codex Worker",
+  "description": "Drive native Codex Desktop sessions as reusable subagent workers from Antigravity — with full desktop visibility, live monitoring, and human-in-the-loop takeover.",
+  "version": "1.18.1",
+  "suggestedPrompts": [
+    "Inspect Codex Subagent capabilities, hook trust status, and attached Workers",
+    "Attach or spawn a Codex Desktop Worker and delegate a task with silent background wait",
+    "Review recent structured Codex Worker turns and verify workspace changes"
+  ]
+}
